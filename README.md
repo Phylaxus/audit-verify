@@ -1,6 +1,7 @@
 # audit-verify
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200117.svg)](https://doi.org/10.5281/zenodo.25200117)
+[![PyPI](https://img.shields.io/pypi/v/phylaxus-audit-verify)](https://pypi.org/project/phylaxus-audit-verify/)
 
 Part of the open formats published by [Phylaxus](https://phylaxus.com/open-source/).
 
@@ -20,7 +21,7 @@ here from the public specifications listed under [Formats](#formats).
 ## Install
 
 ```bash
-pipx install git+https://github.com/Phylaxus/audit-verify
+pipx install phylaxus-audit-verify
 ```
 
 Or run it from a checkout without installing anything:
@@ -34,7 +35,7 @@ checks the post-quantum signature on each checkpoint and runs faster on large
 exports:
 
 ```bash
-pipx install "phylaxus-audit-verify[pq] @ git+https://github.com/Phylaxus/audit-verify"
+pipx install "phylaxus-audit-verify[pq]"
 ```
 
 ## Usage
