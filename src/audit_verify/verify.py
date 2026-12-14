@@ -163,7 +163,9 @@ class _Verifier:
             if ORIGIN_PREFIX + str(entry.get("instance")) != self.origin:
                 raise VerificationError("entry_foreign", f"entry {seq} belongs to another log", seq=seq)
             self.entries.append(entry)
-        self.report.passed("every entry is canonical and in position", f"{len(self.entries)} entries")
+        self.report.passed(
+            "every entry is canonical and in position", _count(len(self.entries), "entry", "entries")
+        )
 
     def _check_root(self) -> None:
         self.tree = MerkleTree([leaf_hash(raw) for raw in self.raw_entries])
@@ -179,7 +181,7 @@ class _Verifier:
             stored = self._signed_checkpoint(text, label)
             self._require_prefix(stored, label)
         count = len(self.source.stored_checkpoints)
-        self.report.passed("every stored checkpoint matches the entries", f"{count} checkpoints")
+        self.report.passed("every stored checkpoint matches the entries", _count(count, "checkpoint"))
 
     # -- second signature ---------------------------------------------------------
 
@@ -371,7 +373,7 @@ class _Verifier:
                 )
             checked += 1
         if checked:
-            self.report.passed("exported payloads match their commitments", f"{checked} payloads")
+            self.report.passed("exported payloads match their commitments", _count(checked, "payload"))
 
     def _check_hash_tiles(self) -> None:
         tile_level = 0
@@ -438,3 +440,7 @@ def _receipts_in(text: str, path: Path) -> list[dict[str, Any]]:
             return [document["ledger_receipt"]]
         return [document]
     raise VerificationError("receipt_invalid", f"{path} is not a ledger receipt")
+
+
+def _count(number: int, singular: str, plural: str = "") -> str:
+    return f"{number} {singular if number == 1 else plural or singular + 's'}"
