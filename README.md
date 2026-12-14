@@ -16,7 +16,7 @@ here from the public specifications listed under [Formats](#formats).
 ## Install
 
 ```bash
-pipx install phylaxus-audit-verify
+pipx install git+https://github.com/Phylaxus/audit-verify
 ```
 
 Or run it from a checkout without installing anything:
@@ -30,7 +30,7 @@ checks the post-quantum signature on each checkpoint and runs faster on large
 exports:
 
 ```bash
-pipx install "phylaxus-audit-verify[pq]"
+pipx install "phylaxus-audit-verify[pq] @ git+https://github.com/Phylaxus/audit-verify"
 ```
 
 ## Usage
