@@ -9,7 +9,7 @@ description = "Offline verifier for Phylaxus audit ledgers and export bundles"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["audit", "transparency-log", "merkle-tree", "rfc6962", "ed25519", "biosecurity"]
 classifiers = [
@@ -40,7 +40,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 110
-target-version = "py39"
+target-version = "py310"
 src = ["src", "tests"]
 
 [tool.ruff.lint]

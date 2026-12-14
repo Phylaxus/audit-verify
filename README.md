@@ -9,7 +9,7 @@ system that produced it. It recomputes the Merkle tree, verifies every
 signature, and fails on the first entry that was edited, removed, reordered
 or inserted after the fact.
 
-It needs Python 3.9 or later and nothing else. It shares no code with the
+It needs Python 3.10 or later and nothing else. It shares no code with the
 Phylaxus engine: hashing, proofs and signature verification are implemented
 here from the public specifications listed under [Formats](#formats).
 
