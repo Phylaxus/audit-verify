@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "audit-verify: offline verifier for Phylaxus audit ledgers"
+abstract: "Offline verifier for Phylaxus audit ledgers. It recomputes the RFC 6962 Merkle tree of an exported ledger, verifies the signed checkpoints and witness cosignatures, and fails on the first entry that was edited, removed, reordered or inserted after the fact."
+authors:
+  - family-names: Soliman
+    given-names: Ziad
+    affiliation: Phylaxus
+version: 1.0.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25200117
+license: MIT
+repository-code: "https://github.com/Phylaxus/audit-verify"
+url: "https://phylaxus.com/open-source/"
+keywords:
+  - "audit log"
+  - "transparency log"
+  - "Merkle tree"
+  - "RFC 6962"
+  - "Ed25519"
+  - "tamper-evident"
+  - "DNA synthesis screening"
+  - "AB 1864"
+  - "NSTM-6"
+references:
+  - type: report
+    title: "Verifiable Nucleic Acid Synthesis Screening Without Sequence Egress: Offline Synthesis Permits and Tamper-Evident Audit Ledgers"
+    authors:
+      - family-names: Soliman
+        given-names: Ziad
+        affiliation: Phylaxus
+    year: 2026
+    doi: 10.5281/zenodo.25198153
+    url: "https://doi.org/10.5281/zenodo.25198153"
