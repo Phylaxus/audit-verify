@@ -1,0 +1,8 @@
+{"payload":{"status":"verified"},"record":"rec_781896c5c910c1ab362aa939","salt":"7nNtU4P+ypufWCYu3weXbARjgJGe3db2U8WiTJexYQw=","seq":3}
+{"payload":{"verdict":"CLEAR"},"record":"rec_f2dcc7deed2670af0c6c6866","salt":"OzXGyYwtqh/vyg/vj9cYsE3AMuNALVl25BAi0CD+Tdc=","seq":4}
+{"payload":{"verdict":"CLEAR"},"record":"rec_c8e4a14bd023c13587345389","salt":"tuOnXpPY8DpQdEzPcL07BcnRTtm7GJpvZi5LH5FiRCE=","seq":5}
+{"payload":{"determination":"CLEAR"},"record":"rec_6e19cd693c80234b4b580bad","salt":"bTK8sLEQoO1Oc2CN0XXfo3S0XptVyLrZaNryj7KglxU=","seq":6}
+{"payload":{"disposition":"fulfilled"},"record":"rec_8bddbe30bc1cf906b9bf5512","salt":"2egHb47bwSpguAM2/hMFirV665n7oNkU08ex+FBbZhs=","seq":7}
+{"payload":{"verdict":"REVIEW"},"record":"rec_9d6d6ecb46d8a922372f1224","salt":"l1OTSevASJbm9zGXI1JxcbXWysOeHldgTEG3s+KwZ1E=","seq":8}
+{"payload":{"root":"f2e45eda6fa116d0fc4095419e4115b0b0b74fc0d9416ec7e131df736c4c06aa","size":9,"time":1804000000},"record":"rec_56073f21f8914d0258e34bf7","salt":"1th8WWo3pWGKGdYu52zL3kuD4zGHBu/w1lcmOcUMSqo=","seq":9}
+{"payload":{"count":"all"},"record":"rec_65de5ac7718e0991b42e72c7","salt":"ebXgGlcWb062kCuPXE23M/CIqNciKg3iMg6Capk7y5o=","seq":10}

@@ -1,0 +1,9 @@
+{
+  "schema": "phylaxus-ledger-receipt/1",
+  "origin": "phylaxus.com/log/inst_a90b7436fc435107",
+  "seq": 8,
+  "leaf_hash": "85621148d73b11a702d6c0ab481022f6d00fb74871461a2f4da3c2c5b46ab930",
+  "ts": "2027-03-02T14:06:21.482Z",
+  "type": "screening.result",
+  "signature": "pCj4uk/kCRCGQDE53jw432vqeW/JLbqORL7DBEMVwZYZDdNOBc0g2Ugi1prSsluLL3Zv9rHTYBxrVM+sKWG9CA=="
+}

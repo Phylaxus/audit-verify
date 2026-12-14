@@ -1,0 +1,8 @@
+{
+  "log_public_key": "Qw5ZQbRlPxa0iAoCjzrf+iUIbifdaajTdSaTRHMFiYI=",
+  "witness": {
+    "name": "witness.example.test",
+    "public_key": "w9zP+vrzENSlviNkvoWBPu4TrE5vWq3apyBGtCoSC4k="
+  },
+  "origin": "phylaxus.com/log/inst_a90b7436fc435107"
+}
