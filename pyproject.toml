@@ -11,7 +11,7 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = []
-keywords = ["audit", "transparency-log", "merkle-tree", "rfc6962", "ed25519", "biosecurity"]
+keywords = ["dna-synthesis-screening", "audit", "transparency-log", "merkle-tree", "rfc6962", "ed25519", "biosecurity"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: Console",
@@ -29,8 +29,11 @@ test = ["pytest>=8"]
 audit-verify = "audit_verify.cli:main"
 
 [project.urls]
-Homepage = "https://phylaxus.com/trust"
+Homepage = "https://phylaxus.com/open-source/"
+Documentation = "https://github.com/Phylaxus/audit-verify#readme"
 Source = "https://github.com/Phylaxus/audit-verify"
+Issues = "https://github.com/Phylaxus/audit-verify/issues"
+"Technical report" = "https://doi.org/10.5281/zenodo.25198153"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/audit_verify"]

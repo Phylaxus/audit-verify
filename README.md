@@ -137,7 +137,7 @@ A ledger never contains a raw sequence. Entries refer to sequences by SHA-256.
 | Bundle layout | [C2SP tlog-tiles](https://c2sp.org/tlog-tiles) |
 
 The parts specific to Phylaxus (entry fields, receipts, payload commitments
-and the second signature line) are described in [docs/FORMAT.md](docs/FORMAT.md).
+and the second signature line) are described in [docs/FORMAT.md](https://github.com/Phylaxus/audit-verify/blob/main/docs/FORMAT.md).
 
 ## Development
 
@@ -170,4 +170,4 @@ The format and its verification are described in:
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/Phylaxus/audit-verify/blob/main/LICENSE)
